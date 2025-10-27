@@ -1,0 +1,6 @@
+# Private keys for SpiceNet bot
+# Add your private keys here, one per line
+# Example:
+# 0x1234567890abcdef...
+
+# Replace with your actual private keys
